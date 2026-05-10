@@ -1,48 +1,67 @@
-# 🚀 Table Tracking
+# 🚀 Table Tracking  
+### Smart Record Management System using Java Swing & File Handling
 
-Smart Record Management System built using Java Swing GUI and File Handling.
-
----
-
-## 📖 About Project
-
-Table Tracking is a desktop-based application developed using Java.  
-The project is designed to manage and track records efficiently with a simple and interactive graphical user interface.
-
-This project demonstrates the implementation of:
-
-- Java Swing GUI
-- File Handling
-- CRUD Operations
-- Event Handling
-- Object-Oriented Programming
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17+-orange?style=for-the-badge&logo=java">
+  <img src="https://img.shields.io/badge/Swing-GUI-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge">
+</p>
 
 ---
 
-## ✨ Features
+## 📌 Overview
 
-- Add Records
-- Update Records
-- Delete Records
-- Search Records
-- Interactive GUI
-- File-Based Data Storage
-- Lightweight & Fast Application
+**Table Tracking** is a modern desktop-based record management application built with **Java Swing** and **File Handling**.  
+The project provides a clean graphical interface for managing records efficiently through CRUD operations.
+
+This application is lightweight, fast, and beginner-friendly while demonstrating important Java development concepts.
 
 ---
 
-## 🛠️ Technologies Used
+# ✨ Key Features
 
-- Java
-- Java Swing
-- GUI
-- File Handling
-- VS Code
-- JDK 17+
+✔️ Add New Records  
+✔️ Update Existing Records  
+✔️ Delete Records  
+✔️ Search & Filter Records  
+✔️ Interactive Java Swing GUI  
+✔️ File-Based Data Storage  
+✔️ Simple & User-Friendly Interface  
+✔️ Fast & Lightweight Application  
 
 ---
 
-## 📂 Project Structure
+# 🖼️ GUI Components Used
+
+| Component | Purpose |
+|----------|----------|
+| `JFrame` | Main Window |
+| `JPanel` | Layout Management |
+| `JButton` | User Actions |
+| `JLabel` | Text Labels |
+| `JTextField` | User Input |
+| `JTable` | Display Records |
+| `JScrollPane` | Scrollable View |
+
+---
+
+# 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,vscode" />
+</p>
+
+- Java  
+- Java Swing  
+- File Handling  
+- Object-Oriented Programming  
+- VS Code  
+- JDK 17+  
+
+---
+
+# 📂 Project Structure
 
 ```bash
 Table-Tracking/
@@ -61,15 +80,27 @@ Table-Tracking/
 
 ---
 
-## ⚙️ How to Run
+# ⚙️ Installation & Setup
 
-### Compile Project
+## 🔹 Clone Repository
+
+```bash
+git clone https://github.com/your-username/Table-Tracking.git
+```
+
+## 🔹 Navigate to Project
+
+```bash
+cd Table-Tracking
+```
+
+## 🔹 Compile the Project
 
 ```bash
 javac Main.java
 ```
 
-### Run Project
+## 🔹 Run the Application
 
 ```bash
 java Main
@@ -77,48 +108,69 @@ java Main
 
 ---
 
-## 🖥️ GUI Components Used
+# 📚 Concepts Implemented
 
-- JFrame
-- JPanel
-- JButton
-- JLabel
-- JTextField
-- JTable
-- JScrollPane
-
----
-
-## 📚 Concepts Used
-
-- Object-Oriented Programming
-- Java Swing
+- Object-Oriented Programming (OOP)
+- Java Swing GUI
 - Event Handling
 - File Handling
 - CRUD Operations
+- Exception Handling
 
 ---
 
-## 🚀 Future Improvements
+# 🚀 Future Enhancements
 
-- Database Integration
-- Login Authentication
-- Dark Mode UI
-- PDF Export System
-- Cloud Backup
-
----
-
-## 👨‍💻 Developer
-
-Adarsh Pandey
-
-LinkedIn: https://www.linkedin.com/in/aadarsh-pandey-775120312
-
-GitHub: https://github.com/
+🔐 Login Authentication System  
+🌙 Dark Mode UI  
+🗄️ Database Integration (MySQL)  
+📄 PDF Export Feature  
+☁️ Cloud Backup Support  
+📊 Analytics Dashboard  
 
 ---
 
-## ⭐ Support
+# 📸 Application Preview
 
-If you like this project, give it a star on GitHub.
+> Add your project screenshots here
+
+```bash
+screenshots/
+│
+├── dashboard.png
+├── add-record.png
+└── search-record.png
+```
+
+---
+
+# 👨‍💻 Developer
+
+## Adarsh Pandey
+
+📧 Passionate Java Developer  
+💡 Interested in Software Development & GUI Applications
+
+### 🌐 Connect With Me
+
+- 💼 LinkedIn:  
+  https://www.linkedin.com/in/aadarsh-pandey-775120312
+
+- 🐙 GitHub:  
+  https://github.com/
+
+---
+
+# ⭐ Support
+
+If you found this project useful:
+
+🌟 Star this repository  
+🍴 Fork the project  
+🛠️ Contribute to improvements  
+
+---
+
+<p align="center">
+  Made with ❤️ using Java Swing
+</p>
